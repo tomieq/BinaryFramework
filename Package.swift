@@ -4,19 +4,19 @@
 import PackageDescription
 
 let package = Package(
-    name: "Camel",
+    name: "DeviceAgentLogs",
     products: [
         .library(
-            name: "Camel",
-            targets: ["Camel"]),
+            name: "DeviceAgentLogs",
+            targets: ["DeviceAgentLogs"]),
     ],
     dependencies: [
     ],
     targets: [
         .binaryTarget(
-            name: "Camel",
-            url: "https://artifactory.otlabs.fr/artifactory/acs-release-local/spm/test/camel/Camel.xcframework.zip",
-            checksum: "19da76b767b299d5f51c21edd2fdc934683e55746cd3412a57bd384793e0486a"
+            name: "DeviceAgentLogs",
+            url: "https://files.tmq.pl/DeviceAgentLogs.xcframework.zip",
+            checksum: "9602cf754d4f99c008abaeea867e631f28f0de4c75d30d80ea4b0c124e9c9fec"
         )
     ]
 )
