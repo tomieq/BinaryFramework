@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DeviceAgentLogs",
-            url: "https://files.tmq.pl/DeviceAgentLogs.xcframework.zip",
-            checksum: "9602cf754d4f99c008abaeea867e631f28f0de4c75d30d80ea4b0c124e9c9fec"
+            url: "https://artifacts.ist.idemia.com/artifactory/acs-release-remote/spm/DeviceAgentLogs/2026.07.24/DeviceAgentLogs-2026.07.24-0b7cd6b5c24ae85e8df71e4fb28570b7e7698a9757cb090b1057cad4e2c18b55.xcframework.zip",
+            checksum: "0b7cd6b5c24ae85e8df71e4fb28570b7e7698a9757cb090b1057cad4e2c18b55"
         )
     ]
 )
